@@ -8,9 +8,9 @@ export const GlassCard: React.FC<{
   onClick?: () => void 
 }> = ({ children, className = "", hover = false, onClick }) => (
   <motion.div 
-    whileHover={hover ? { y: -5, boxShadow: "0 10px 40px -10px rgba(167, 139, 250, 0.2)" } : {}}
+    whileHover={hover ? { y: -5, scale: 1.02, boxShadow: "0 10px 40px -10px rgba(167, 139, 250, 0.2)" } : {}}
     onClick={onClick}
-    className={`backdrop-blur-2xl bg-white/5 border border-white/10 rounded-2xl p-4 md:p-6 shadow-2xl relative overflow-hidden flex flex-col ${className}`}
+    className={`backdrop-blur-2xl bg-white/5 border border-white/10 rounded-2xl p-4 md:p-6 shadow-2xl relative overflow-hidden flex flex-col transition-colors duration-300 ${className}`}
   >
     <div className="absolute inset-0 bg-gradient-to-br from-violet-500/5 via-transparent to-amber-500/5 pointer-events-none" />
     <div className="relative z-10 flex-1">

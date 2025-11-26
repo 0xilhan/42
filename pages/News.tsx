@@ -46,7 +46,7 @@ export default function NewsPage() {
     <PageTransition>
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 pb-8">
         {NEWS_UPDATES.map((item, i) => (
-          <GlassCard key={i} hover className="p-0 overflow-hidden group border-0 bg-slate-900">
+          <GlassCard key={i} hover className="p-0 overflow-hidden group hover:border-violet-500/50 bg-slate-900 transition-colors">
              {/* Image Container 16:9 */}
              <div className="relative w-full aspect-video overflow-hidden">
                <div className="absolute inset-0 bg-violet-900/20 mix-blend-overlay z-10" />
